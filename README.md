@@ -12,10 +12,17 @@ Validate LongitudeOne spatial objects explicitly with Symfony Validator.
 The library checks spatial objects supplied by spatial-types; it does not parse strings,
 repair geometries or reproject coordinates.
 
+## Version support
+
+The first stable 1.x release is planned. The published preview is `1.0.0-RC`.
+The roadmap targets active support through 31 December 2027 and security fixes through 31 December 2028.
+The next major, 2.x, is forecast for 2028.
+
 ## Installation
 
 ```sh
-composer require longitude-one/spatial-validator:^1.0.0
+composer config repositories.spatial-validator vcs https://github.com/longitude-one/spatial-validator
+composer require longitude-one/spatial-validator:1.0.0-RC longitude-one/spatial-types:1.0.0-RC.1
 ```
 
 ## Usage
