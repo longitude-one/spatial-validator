@@ -20,6 +20,15 @@ The next major, 2.x, is forecast for 2028.
 
 ## Installation
 
+If you are starting in an empty directory, create a Composer project first.
+
+```sh
+composer init --no-interaction --name=example/spatial-validation
+```
+
+From your Composer project, add the repository and install the preview with
+its compatible Spatial Types release candidate.
+
 ```sh
 composer config repositories.spatial-validator vcs https://github.com/longitude-one/spatial-validator
 composer require longitude-one/spatial-validator:1.0.0-RC longitude-one/spatial-types:1.0.0-RC.1
